@@ -1,1 +1,11 @@
 node_modules/
+
+# RDE Harness (rde init)
+rde/scratch/
+rde/.state/
+rde/config.yaml
+rde/inventory/
+rde/tests/results/
+.pi/
+.env
+.env.local
